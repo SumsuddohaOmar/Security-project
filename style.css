@@ -12,7 +12,7 @@
 
 
 .banner{
-    background-image: url(images/Div\ [banner]\ \(1\).png), linear-gradient(rgba(33, 37, 41, 1));
+    background-image: url(images/bg.png), linear-gradient(rgba(33, 37, 41, 1));
     background-blend-mode: overlay;
     background-repeat: no-repeat;
     background-position: center;

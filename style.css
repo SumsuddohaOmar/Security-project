@@ -47,3 +47,20 @@
     font-style: italic;
     color: white;
 }
+.t-btn{
+  margin-top: 10px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+  background-color: rgba(251, 157, 92, 1);
+}
+
+@media only screen and (min-width:400px) and (max-width:767px){
+  .navbar{
+    display: block;
+  }
+  .logo img{
+    width: 50%;
+  }
+}

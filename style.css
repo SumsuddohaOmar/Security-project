@@ -56,11 +56,17 @@
   background-color: rgba(251, 157, 92, 1);
 }
 
+/* certify section */
+.certify{
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  background-color: #f9f9f9;
+  margin: 0px 50px;
+}
+
 @media only screen and (min-width:400px) and (max-width:767px){
-  .navbar{
-    display: block;
-  }
-  .logo img{
-    width: 50%;
-  }
+
 }

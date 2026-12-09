@@ -1,7 +1,3 @@
-* {
-  margin: 0px;
-  padding: 0px;
-}
 .inter-font{
   font-family: "Inter", sans-serif;
   font-style: normal;
@@ -11,14 +7,14 @@
 }
 
 
-.banner{
+.bannerr{
     background-image: url(images/bg.png), linear-gradient(rgba(33, 37, 41, 1));
     background-blend-mode: overlay;
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
 }
-.navbar {
+.navbarr {
   height: 100px;
   padding-top: 30px;
   display: flex;
@@ -28,7 +24,7 @@
 .logo img {
   width: 100%;
 }
-.menu {
+.menuu {
   display: flex;
   gap: 50px;
 }
@@ -65,8 +61,4 @@
   gap: 100px;
   background-color: #f9f9f9;
   margin: 0px 50px;
-}
-
-@media only screen and (min-width:400px) and (max-width:767px){
-
 }
